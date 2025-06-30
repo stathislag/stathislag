@@ -1,39 +1,39 @@
 # 👋 Hello, I'm Stathis!
 
 ## 💼 About Me
-I'm a **Service Desk Engineer** with a strong background in **IT support, networking, and cloud technologies**.  
-My journey in IT started in 2005 with studies in **Computer, Networks, and Communications Technology**, and since then, I've gained experience in various technical and security-related roles.  
-Currently, I'm focusing on **cloud infrastructure and networking**.
+I'm an **IT Systems & Support Engineer** with a strong foundation in **infrastructure, monitoring**, and **cloud technologies**.  
+My IT journey began in 2005 with formal training in **Computer, Network, and Communication Systems**, and since then, I’ve supported business-critical environments through technical precision and structured processes.  
+I'm currently focused on **hybrid cloud infrastructure** and **platform operations** (Azure, Windows Server, AD/Exchange, LogicMonitor).
 
 ## 🎯 Areas of Interest
-- ☁️ Cloud Technologies (**Azure, AWS, Google Cloud**)
-- 🌐 Infrastructure & Networking
-- 🛠️ IT Support & Automation
-- 📊 Monitoring & Observability
-- 🔐 Cybersecurity Fundamentals
+- ☁️ **Cloud Infrastructure** (Azure | AWS | Google Cloud)
+- 🔄 **Automation & IT Operations**
+- 📡 **Monitoring & Observability**
+- 🌐 **Networking & Identity Management**
+- 🔐 **Cloud Security Fundamentals**
 
 ## 📜 Certifications
-- ✅ **AZ-900: Microsoft Azure Fundamentals**
-- ✅ **AWS Certified Cloud Practitioner**
-- ✅ **Microsoft 365 Certified: Fundamentals**
-- ✅ **LogicMonitor Certified Professional**
-- ✅ **ECPE (English Proficiency)**  
-- 📖 *Currently working on* **AZ-104: Microsoft Azure Administrator**
+- ✅ AZ-900: Microsoft Azure Fundamentals  
+- ✅ AWS Certified Cloud Practitioner  
+- ✅ Microsoft 365 Certified: Fundamentals  
+- ✅ LogicMonitor Certified Professional  
+- ✅ ECPE: English Proficiency (C2)  
+- 📚 *Currently preparing for:* **AZ-104: Azure Administrator Associate**
 
 ## 🛠️ Tech Stack
-- **Cloud:** Azure, AWS  
-- **OS:** Windows, Linux  
-- **Networking:** TCP/IP, DNS, DHCP, VPN, Firewalls  
+- **Cloud:** Azure (IAM, VNets, Storage), AWS (Core Services)  
+- **Infra:** Windows Server, AD, Exchange Online  
 - **Monitoring:** LogicMonitor, Azure Monitor  
-- **Scripting & Automation:** PowerShell, Bash  
+- **Networking:** DNS, DHCP, TCP/IP, VPN, Firewalls  
+- **Automation:** PowerShell, Bash  
 
-## 📌 Goals for 2025
-- 🏆 Obtain **AZ-104: Microsoft Azure Administrator** certification  
-- 🌍 Explore **Cloud Networking & Security**  
-- 🏗 Gain hands-on experience in **Infrastructure as Code (IaC)**  
+## 📌 2025 Goals
+- 🎯 Earn AZ-104 and continue to AZ-700 (Network Engineer Associate)  
+- 🚀 Build a home lab with hybrid cloud scenarios  
+- 🧱 Gain hands-on with **Infrastructure as Code** (Terraform, Bicep)
 
-## 📫 Get in Touch
-- **LinkedIn:** <a href="https://www.linkedin.com/in/stathis-lagos/" target="_blank">Go</a>  
-- **GitHub:** <a href="https://github.com/stathislag" target="_blank">Go</a>   
+## 🌐 Let's Connect
+- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/stathis-lagos/)  
+- 🔗 [GitHub Portfolio](https://github.com/stathislag)  
 
-Feel free to connect and collaborate! 🚀
+I’m always open to learning, collaborating, and contributing to real-world tech. Let’s connect!
