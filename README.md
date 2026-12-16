@@ -25,7 +25,7 @@ This repository brings together hands-on scripts, lab notes, and operational gui
 
 ## 📜 Certifications & Education
 * **Microsoft Certified: Azure Fundamentals (AZ-900)**
-* * **CompTIA Network+**
+*  **CompTIA Network+**
 * **Commvault Certified Engineer – Command Center**
 * **Commvault Certified Engineer – CommCell Console**
 * **AWS Certified Cloud Practitioner**
