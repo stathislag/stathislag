@@ -1,39 +1,45 @@
-# 👋 Hello, I'm Stathis!
+# 👋 Hi, I'm Stathis (Efstathios) Lagos
 
-## 💼 About Me
-I'm an **IT Systems & Support Engineer** with a strong foundation in **infrastructure, monitoring**, and **cloud technologies**.  
-My IT journey began in 2005 with formal training in **Computer, Network, and Communication Systems**, and since then, I’ve supported business-critical environments through technical precision and structured processes.  
-I'm currently focused on **hybrid cloud infrastructure** and **platform operations** (Azure, Windows Server, AD/Exchange, LogicMonitor).
+**Infrastructure & Systems Engineer | Hybrid Cloud, Windows/Linux, Virtualization & Monitoring**
 
-## 🎯 Areas of Interest
-- ☁️ **Cloud Infrastructure** (Azure | AWS | Google Cloud)
-- 🔄 **Automation & IT Operations**
-- 📡 **Monitoring & Observability**
-- 🌐 **Networking & Identity Management**
-- 🔐 **Cloud Security Fundamentals**
+I am an IT Systems & Infrastructure Engineer experienced in supporting business-critical operations, incident management, SLA adherence, and hybrid environments. My background spans on-premises enterprise systems, virtualization, identity, backup/recovery, patching, and cloud infrastructure—combining structured operational discipline with hands-on automation.
 
-## 📜 Certifications
-- ✅ AZ-900: Microsoft Azure Fundamentals  
-- ✅ AWS Certified Cloud Practitioner  
-- ✅ Microsoft 365 Certified: Fundamentals  
-- ✅ LogicMonitor Certified Professional  
-- ✅ ECPE: English Proficiency (C2)  
-- 📚 *Currently preparing for:* **AZ-104: Azure Administrator Associate**
+---
 
-## 🛠️ Tech Stack
-- **Cloud:** Azure (IAM, VNets, Storage), AWS (Core Services)  
-- **Infra:** Windows Server, AD, Exchange Online  
-- **Monitoring:** LogicMonitor, Azure Monitor  
-- **Networking:** DNS, DHCP, TCP/IP, VPN, Firewalls  
-- **Automation:** PowerShell, Bash  
+## 🎯 Core Focus Areas
+* **Hybrid Cloud & Infrastructure:** Microsoft Azure, Windows Server, Linux (SUSE / Oracle / enterprise Linux), VMware
+* **Identity, Backup & Endpoint Operations:** Active Directory, Microsoft Entra ID, backup & recovery (Commvault), OS patching & endpoint visibility (Tanium)
+* **Monitoring & Incident Response:** LogicMonitor, Azure Monitor, proactive alerting, root-cause triage, 24/7 operational continuity
+* **Automation & IaC:** PowerShell, Bash, Infrastructure as Code (Terraform, Bicep)
+* **Networking Fundamentals:** TCP/IP, DNS, DHCP, VPNs, routing/switching & firewall concepts
 
-## 📌 2025 Goals
-- 🎯 Earn AZ-104 and continue to AZ-700 (Network Engineer Associate)  
-- 🚀 Build a home lab with hybrid cloud scenarios  
-- 🧱 Gain hands-on with **Infrastructure as Code** (Terraform, Bicep)
+---
 
-## 🌐 Let's Connect
-- 🔗 [LinkedIn Profile](https://www.linkedin.com/in/stathis-lagos/)  
-- 🔗 [GitHub Portfolio](https://github.com/stathislag)  
+## 🧪 Portfolio & Practical Labs
+This repository brings together hands-on scripts, lab notes, and operational guides focused on real-world infrastructure tasks:
+* **Azure & Hybrid Cloud:** Resource organization, networking fundamentals, virtual machines, identity/access concepts, and monitoring
+* **Windows & Linux Administration:** PowerShell and Bash utilities for system checks, service/disk monitoring, automation, and troubleshooting
+* **Backup, Observability & Operations:** Commvault backup/recovery concepts, LogicMonitor / Azure Monitor alerts, and structured incident response runbooks
 
-I’m always open to learning, collaborating, and contributing to real-world tech. Let’s connect!
+---
+
+## 📜 Certifications & Education
+* **Microsoft Certified: Azure Fundamentals (AZ-900)**
+* **AWS Certified Cloud Practitioner**
+* **Microsoft 365 Certified: Fundamentals**
+* **LogicMonitor Certified Professional**
+* **CompTIA Network+**
+* **Commvault Certified Engineer – Command Center && CommCell Console**
+
+---
+
+## 🚀 Current Learning & Roadmap
+* **AZ-104:** Microsoft Azure Administrator Associate
+* **Infrastructure as Code:** Hands-on labs with **Terraform** and **Bicep**
+* **Hybrid & Monitoring Labs:** Expanding practical automation scripts, monitoring templates, and documented architecture labs
+
+---
+
+## 🌐 Connect
+* **LinkedIn:** [Stathis (Efstathios) Lagos](https://www.linkedin.com/in/stathis-lagos)
+* **GitHub:** [Cloud & Infrastructure Portfolio](https://github.com/stathislag)
