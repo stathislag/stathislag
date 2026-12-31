@@ -25,7 +25,7 @@ My days are Windows, SUSE and Oracle systems that need patching, SAP and SQL dat
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge)
 
-* 🩹 **Patching:** Tanium when it behaves, by hand when it doesn't
+* 🩹 **Patching:** Tanium, plus manual patching when it's needed
 * 💾 **Backups:** Commvault for file servers, SQL Server and SAP (HANA, Oracle, DB2, MaxDB)
 * 📈 **Monitoring:** LogicMonitor and Azure Monitor, from the first alert to the root cause
 * 🔑 **Microsoft 365 & identity:** Active Directory and Entra ID
@@ -38,7 +38,7 @@ My days are Windows, SUSE and Oracle systems that need patching, SAP and SQL dat
 ### [Patching Validation Toolkit](https://github.com/stathislag/patching-validation-toolkit)
 For the moment right after a reboot when someone asks "so, is it OK?"
 
-PowerShell and Bash checks to run before and after patching Windows Server and Linux: disk space, pending reboots, service health. It can also save a report for the change ticket.
+Run it before and after patching, and it shows you which services stopped and what changed. With a full SOP for Windows Server and Linux.
 
 ---
 
