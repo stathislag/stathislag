@@ -60,5 +60,5 @@ PowerShell and Bash checks to run before and after patching Windows Server and L
 
 ---
 
-## 💬 Say hi
-Want to talk patching, backups or labs? Find me on [LinkedIn](https://www.linkedin.com/in/stathis-lagos).
+## 🤝 Let's compare notes
+Got a patching horror story, or a backup that saved your weekend? I'd like to hear it: [find me on LinkedIn](https://www.linkedin.com/in/stathis-lagos).
