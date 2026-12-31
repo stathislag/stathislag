@@ -1,24 +1,44 @@
-# 👋 Hi, I'm Stathis (Efstathios) Lagos
+# 👋 Hey, I'm Stathis
 
-**Infrastructure & Systems Engineer | Hybrid Cloud, Windows/Linux, Virtualization & Monitoring**
+**Infrastructure & Systems Engineer. I patch it, back it up, and keep an eye on it.**
 
-I work on enterprise infrastructure: patching Windows, SUSE and Oracle systems with Tanium, protecting file servers, SQL and SAP databases with Commvault, monitoring with LogicMonitor, and supporting Microsoft 365.
+My days are Windows, SUSE and Oracle systems that need patching, SAP and SQL databases that need a backup you can actually restore, and LogicMonitor alerts that need an answer. Add some Microsoft 365 and you have the full picture.
 
----
-
-## 🎯 Core Focus Areas
-* **Hybrid Cloud & Infrastructure:** Microsoft Azure, Windows Server, Linux (SUSE / Oracle / enterprise Linux), VMware
-* **Microsoft 365 & Identity:** Microsoft 365, Active Directory, Microsoft Entra ID
-* **Backup & Recovery:** Commvault for file servers, SQL Server and SAP systems (HANA, Oracle, DB2, MaxDB)
-* **Patching & Endpoint Operations:** Tanium and manual patching across Windows, SUSE Linux and Oracle
-* **Monitoring & Incident Response:** LogicMonitor, Azure Monitor, proactive alerting, root-cause triage, 24/7 operational continuity
-* **Automation:** PowerShell, Bash
-* **Networking Fundamentals:** TCP/IP, DNS, DHCP, VPNs, routing/switching & firewall concepts
+> 🛑 **House rule:** Plan. Snapshot. Validate. Patch. Verify. And never patch production on a Friday.
 
 ---
 
-## 🧪 Featured Project
-**[Patching Validation Toolkit](https://github.com/stathislag/patching-validation-toolkit)**: a patching runbook with pre- and post-patch checks for Windows Server and Linux, written in PowerShell and Bash. Checks disk space, pending reboots and service health, and can export a post-patch report for the change ticket.
+## 🧰 What I work with
+
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge)
+![SUSE](https://img.shields.io/badge/SUSE-30BA78?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle-C74634?style=for-the-badge)
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge)
+
+![Commvault](https://img.shields.io/badge/Commvault-5B2C83?style=for-the-badge)
+![Tanium](https://img.shields.io/badge/Tanium-D7263D?style=for-the-badge)
+![LogicMonitor](https://img.shields.io/badge/LogicMonitor-0A6EBD?style=for-the-badge)
+
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=for-the-badge)
+![Entra ID](https://img.shields.io/badge/Entra%20ID-0F6CBD?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge)
+
+* 🩹 **Patching:** Tanium when it behaves, by hand when it doesn't
+* 💾 **Backups:** Commvault for file servers, SQL Server and SAP (HANA, Oracle, DB2, MaxDB)
+* 📈 **Monitoring:** LogicMonitor and Azure Monitor, from the first alert to the root cause
+* 🔑 **Microsoft 365 & identity:** Active Directory and Entra ID
+* 🌐 **Networking:** enough TCP/IP, DNS and firewalls to check before blaming the network
+
+---
+
+## 🧪 Something I built
+
+### [Patching Validation Toolkit](https://github.com/stathislag/patching-validation-toolkit)
+For the moment right after a reboot when someone asks "so, is it OK?"
+
+PowerShell and Bash checks to run before and after patching Windows Server and Linux: disk space, pending reboots, service health. It can also save a report for the change ticket.
 
 ---
 
@@ -33,12 +53,12 @@ I work on enterprise infrastructure: patching Windows, SUSE and Oracle systems w
 
 ---
 
-## 🚀 Current Learning & Roadmap
-* **AZ-104:** Microsoft Azure Administrator Associate
-* **Infrastructure as Code:** Hands-on labs with **Terraform** and **Bicep**
-* **Hybrid & Monitoring Labs:** Expanding practical automation scripts, monitoring templates, and documented architecture labs
+## 🚀 What I'm learning now
+* **AZ-104:** next exam on the list
+* **Terraform and Bicep:** building labs, breaking them, building them again
+* **Monitoring labs:** scripts and templates I can reuse
 
 ---
 
-## 🌐 Connect
-* **LinkedIn:** [Stathis (Efstathios) Lagos](https://www.linkedin.com/in/stathis-lagos)
+## 💬 Say hi
+Want to talk patching, backups or labs? Find me on [LinkedIn](https://www.linkedin.com/in/stathis-lagos).
