@@ -2,37 +2,34 @@
 
 **Infrastructure & Systems Engineer | Hybrid Cloud, Windows/Linux, Virtualization & Monitoring**
 
-I am an IT Systems & Infrastructure Engineer experienced in supporting business-critical operations, incident management, SLA adherence, and hybrid environments. My background spans on-premises enterprise systems, virtualization, identity, backup/recovery, patching, and cloud infrastructure—combining structured operational discipline with hands-on automation.
+I work on enterprise infrastructure: patching Windows, SUSE and Oracle systems with Tanium, protecting file servers, SQL and SAP databases with Commvault, monitoring with LogicMonitor, and supporting Microsoft 365.
 
 ---
 
 ## 🎯 Core Focus Areas
 * **Hybrid Cloud & Infrastructure:** Microsoft Azure, Windows Server, Linux (SUSE / Oracle / enterprise Linux), VMware
-* **Identity, Backup & Endpoint Operations:** Active Directory, Microsoft Entra ID, backup & recovery (Commvault), OS patching & endpoint visibility (Tanium)
+* **Microsoft 365 & Identity:** Microsoft 365, Active Directory, Microsoft Entra ID
+* **Backup & Recovery:** Commvault for file servers, SQL Server and SAP systems (HANA, Oracle, DB2, MaxDB)
+* **Patching & Endpoint Operations:** Tanium and manual patching across Windows, SUSE Linux and Oracle
 * **Monitoring & Incident Response:** LogicMonitor, Azure Monitor, proactive alerting, root-cause triage, 24/7 operational continuity
-* **Automation & IaC:** PowerShell, Bash, Infrastructure as Code (Terraform, Bicep)
+* **Automation:** PowerShell, Bash
 * **Networking Fundamentals:** TCP/IP, DNS, DHCP, VPNs, routing/switching & firewall concepts
 
 ---
 
-## 🧪 Portfolio & Practical Labs
-This repository brings together hands-on scripts, lab notes, and operational guides focused on real-world infrastructure tasks:
-* **Azure & Hybrid Cloud:** Resource organization, networking fundamentals, virtual machines, identity/access concepts, and monitoring
-* **Windows & Linux Administration:** PowerShell and Bash utilities for system checks, service/disk monitoring, automation, and troubleshooting
-* **Backup, Observability & Operations:** Commvault backup/recovery concepts, LogicMonitor / Azure Monitor alerts, and structured incident response runbooks
+## 🧪 Featured Project
+**[Patching Validation Toolkit](https://github.com/stathislag/patching-validation-toolkit)**: a patching runbook with pre- and post-patch checks for Windows Server and Linux, written in PowerShell and Bash. Checks disk space, pending reboots and service health, and can export a post-patch report for the change ticket.
 
 ---
 
-## 📜 Certifications & Education
-* **Microsoft Certified: Azure Fundamentals (AZ-900)**
-*  **CompTIA Network+**
+## 📜 Certifications
 * **Commvault Certified Engineer – Command Center**
 * **Commvault Certified Engineer – CommCell Console**
-* **AWS Certified Cloud Practitioner**
 * **LogicMonitor Certified Professional**
+* **CompTIA Network+**
+* **Microsoft Certified: Azure Fundamentals (AZ-900)**
 * **Microsoft 365 Certified: Fundamentals**
-
-
+* **AWS Certified Cloud Practitioner**
 
 ---
 
@@ -45,4 +42,3 @@ This repository brings together hands-on scripts, lab notes, and operational gui
 
 ## 🌐 Connect
 * **LinkedIn:** [Stathis (Efstathios) Lagos](https://www.linkedin.com/in/stathis-lagos)
-* **GitHub:** [Cloud & Infrastructure Portfolio](https://github.com/stathislag)
