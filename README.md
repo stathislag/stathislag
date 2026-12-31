@@ -49,7 +49,6 @@ PowerShell and Bash checks to run before and after patching Windows Server and L
 * **CompTIA Network+**
 * **Microsoft Certified: Azure Fundamentals (AZ-900)**
 * **Microsoft 365 Certified: Fundamentals**
-* **AWS Certified Cloud Practitioner**
 
 ---
 
